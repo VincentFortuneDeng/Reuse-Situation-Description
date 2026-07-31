@@ -1,0 +1,55 @@
+@mixin card-base {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 8px;
+  color: var(--ep-text-color-primary);
+}
+
+@mixin card-header {
+  height: 40px;
+  background-image: url('/img/card_title_background.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+
+@mixin card-title {
+  color: white;
+  font-family: 'MiSans', sans-serif;
+  font-size: 18px;
+}
+
+@mixin card-body {
+  padding: 8px 8px;
+  background: var(--ep-card-panel-bg);
+  width: 100%;
+  height: calc(100% - 40px);
+}
+@mixin stat-card__content {
+
+  z-index: 1;
+}
+@mixin stat-card__unit {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+
+@mixin card-placeholder($height) {
+  height: $height;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+

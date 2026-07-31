@@ -1,0 +1,17 @@
+@mixin widget-base {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 8px;
+  color: var(--ep-text-color-primary);
+}
+
+@mixin widget-head {
+  padding: 12px 16px 16px;
+  background: var(--ep-card-panel-bg);
+  border-radius: 0 0 4px 4px;
+}
+
+@mixin widget-body-background {
+  background: rgba(0, 39, 64, 0.7);
+}

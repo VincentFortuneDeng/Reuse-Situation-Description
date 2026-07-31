@@ -1,0 +1,49 @@
+// 通用表格样式
+@mixin common-table {
+  background: transparent;
+  font-size: 12px;
+  font-weight: normal;
+  color: rgba(255, 255, 255, 0.9);
+
+  .ep-table__header {
+    background: transparent;
+    tr {
+      background: transparent;
+      th {
+        background: rgba(18, 104, 179, 0.63);
+        color: rgba(255, 255, 255, 0.9);
+        border-bottom: 0px solid rgba(74, 144, 226, 0.3);
+        font-weight: bold;
+        padding: 6px 6px;
+      }
+    }
+  }
+
+  .ep-table__body {
+    tr {
+      background: transparent;
+
+      td {
+        border-bottom: 0px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.8);
+        padding: 4px 6px;
+      }
+    }
+  }
+
+  .ep-table__empty-block {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .ep-table__header .cell,
+  .ep-table__body .cell {
+    padding: 0px 0px;
+  }
+
+  .ep-table__header-wrapper tbody td.ep-table__cell {
+    background-color: var(--ep-table-row-hover-bg-color);
+    color: var(--ep-table-text-color);
+  }
+}
+

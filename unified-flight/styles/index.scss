@@ -1,0 +1,90 @@
+// import dark theme
+@use 'element-plus/theme-chalk/src/dark/css-vars.scss' as *;
+
+// import blue theme
+@use './element/blue.scss' as *;
+
+// :root {
+//   --ep-color-primary: red;
+// }
+
+body {
+  font-family:
+          Inter, system-ui, Avenir, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+          '微软雅黑', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+a {
+  color: var(--ep-color-primary);
+}
+
+code {
+  border-radius: 2px;
+  padding: 2px 4px;
+  background-color: var(--ep-color-primary-light-9);
+  color: var(--ep-color-primary);
+}
+
+#nprogress {
+  pointer-events: none;
+}
+
+#nprogress .bar {
+  background: rgb(13, 148, 136);
+  opacity: 0.75;
+  position: fixed;
+  z-index: 1031;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+}
+
+// 修复浏览器自动填充时的白色背景问题
+// 应用到整个项目的所有 Element Plus 输入框
+// 根据实际 DOM 结构：.ep-input__wrapper > input.ep-input__inner
+.ep-input__wrapper .ep-input__inner:-webkit-autofill,
+.ep-input__wrapper .ep-input__inner:-webkit-autofill:hover,
+.ep-input__wrapper .ep-input__inner:-webkit-autofill:focus,
+.ep-input__wrapper .ep-input__inner:-webkit-autofill:active,
+.ep-input__inner:-webkit-autofill,
+.ep-input__inner:-webkit-autofill:hover,
+.ep-input__inner:-webkit-autofill:focus,
+.ep-input__inner:-webkit-autofill:active,
+input.ep-input__inner:-webkit-autofill,
+input.ep-input__inner:-webkit-autofill:hover,
+input.ep-input__inner:-webkit-autofill:focus,
+input.ep-input__inner:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--ep-bg-color, transparent) inset !important;
+  box-shadow: 0 0 0 1000px var(--ep-bg-color, transparent) inset !important;
+  -webkit-text-fill-color: var(--ep-text-color-primary, inherit) !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+  caret-color: var(--ep-text-color-primary, inherit) !important;
+}
+
+// 登录页面特殊处理：确保使用透明背景和白色文字
+.login-overlay,
+.login-container,
+.login-box {
+  .ep-input__wrapper .ep-input__inner:-webkit-autofill,
+  .ep-input__wrapper .ep-input__inner:-webkit-autofill:hover,
+  .ep-input__wrapper .ep-input__inner:-webkit-autofill:focus,
+  .ep-input__wrapper .ep-input__inner:-webkit-autofill:active,
+  .ep-input__inner:-webkit-autofill,
+  .ep-input__inner:-webkit-autofill:hover,
+  .ep-input__inner:-webkit-autofill:focus,
+  .ep-input__inner:-webkit-autofill:active,
+  input.ep-input__inner:-webkit-autofill,
+  input.ep-input__inner:-webkit-autofill:hover,
+  input.ep-input__inner:-webkit-autofill:focus,
+  input.ep-input__inner:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+    box-shadow: 0 0 0 1000px transparent inset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transition: background-color 5000s ease-in-out 0s !important;
+    caret-color: #ffffff !important;
+  }
+}

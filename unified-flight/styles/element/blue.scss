@@ -1,0 +1,230 @@
+// 蓝色主题样式变量
+// 深蓝色背景，白色字体
+
+$--colors: (
+        'primary': (
+                'base': #ff00ff,
+        ),
+        'success': (
+                'base': #67c23a,
+        ),
+        'warning': (
+                'base': #e6a23c,
+        ),
+        'danger': (
+                'base': #f56c6c,
+        ),
+        'error': (
+                'base': #f56c6c,
+        ),
+        'info': (
+                'base': #42b8dd,
+        ),
+);
+
+// 蓝色主题的 CSS 变量
+:root.blue {
+  // 背景色 - 深蓝色
+  --ep-bg-color: #012f51;
+  --ep-bg-color-page: #0a6dd5;
+  --ep-bg-color-overlay: #0d448b;
+
+  //按钮颜色
+  --ep-botton-bg-color: rgba(0, 38, 64, 0.7);
+  --ep-botton-border-color: rgba(0, 196, 255, 0.6);
+  --ep-botton-box-shadow:inset 0px 0px 4px  rgba(40, 143, 212, 1);
+
+
+  --ep-botton-hover-bg-color: rgba(0, 117, 135, 0.76);
+  --ep-botton-selected-bg-color: rgba(0, 117, 135, 0.76);
+
+
+  // 文本颜色 - 白色
+  --ep-text-color-primary: #ffffff;
+  --ep-text-color-hover: #9bc3ec;
+  --ep-text-color-regular: #e0e0e0;
+  --ep-text-color-secondary: #b0b0b0;
+  --ep-text-color-placeholder: #808080;
+  --ep-text-color-disabled: #606060;
+
+  // 边框颜色
+  --ep-border-color: #aec0d2;
+  --ep-border-color-light: #274c71;
+  --ep-border-color-lighter: #0a1a2a;
+  --ep-border-color-extra-light: #0a0f1a;
+  --ep-border-color-dark: #3a4a5a;
+  --ep-border-color-darker: #4a5a6a;
+
+  // 填充颜色
+  --ep-fill-color: #1e6ef8;
+  --ep-fill-color-light: rgba(48, 112, 192, 0.76); //表格鼠标悬停
+  --ep-fill-color-lighter: rgba(47, 143, 241, 0.2);  //表格奇数行背景色
+  --ep-fill-color-extra-light: #96eab8;
+  --ep-fill-color-dark: #0a9b71;
+  --ep-fill-color-darker: #e1ca28;
+  --ep-fill-color-blank: transparent;
+  //表格
+  //--ep-table-row-hover-bg-color: #ff0000;
+
+  // 统计卡片内容背景渐变
+  --ep-card-panel-bg: linear-gradient(180deg, rgba(0, 38, 64, 0.82) 0%, rgba(6, 49, 78, 0.37) 100%);
+  --ep-widget-bg: rgba(0, 39, 64, 0.7);
+
+  // 遮罩层
+  --ep-mask-color: rgba(0, 0, 0, 0.8);
+  --ep-mask-color-extra-light: rgba(0, 0, 0, 0.3);
+
+  // Element Plus 组件颜色变量
+  --ep-color-primary: rgba(0, 196, 255, 1);
+  --ep-color-primary-light-3: #66b1ff;
+  --ep-color-primary-light-5: #85c1ff;
+  --ep-color-primary-light-7: #a6d1ff;
+  --ep-color-primary-light-8: #b3d8ff;
+  --ep-color-primary-light-9: #c6e2ff;
+  --ep-color-primary-dark-2: #337ecc;
+
+  --ep-color-success: #67c23a;
+  --ep-color-success-light-3: #95d475;
+  --ep-color-success-light-5: #b3e19d;
+  --ep-color-success-light-7: #d1edc4;
+  --ep-color-success-light-8: #e1f3d8;
+  --ep-color-success-light-9: #f0f9eb;
+  --ep-color-success-dark-2: #529b2e;
+
+  --ep-color-warning: #e6a23c;
+  --ep-color-warning-light-3: #eebe77;
+  --ep-color-warning-light-5: #f3d19e;
+  --ep-color-warning-light-7: #f8e3c5;
+  --ep-color-warning-light-8: #faecd8;
+  --ep-color-warning-light-9: #fdf6ec;
+  --ep-color-warning-dark-2: #b88230;
+
+  --ep-color-danger: #f56c6c;
+  --ep-color-danger-light-3: #f89898;
+  --ep-color-danger-light-5: #fab6b6;
+  --ep-color-danger-light-7: #fcd3d3;
+  --ep-color-danger-light-8: #fde2e2;
+  --ep-color-danger-light-9: #fef0f0;
+  --ep-color-danger-dark-2: #c45656;
+
+  --ep-color-error: #f56c6c;
+  --ep-color-error-light-3: #f89898;
+  --ep-color-error-light-5: #fab6b6;
+  --ep-color-error-light-7: #fcd3d3;
+  --ep-color-error-light-8: #fde2e2;
+  --ep-color-error-light-9: #fef0f0;
+  --ep-color-error-dark-2: #c45656;
+
+  --ep-color-info: #42b8dd;
+  --ep-color-info-light-3: #79c8e4;
+  --ep-color-info-light-5: #9dd5ea;
+  --ep-color-info-light-7: #c1e2f0;
+  --ep-color-info-light-8: #d3eaf5;
+  --ep-color-info-light-9: #e5f2f8;
+  --ep-color-info-dark-2: #3593b0;
+
+  --ep-slider-runway-bg-color: #274c71;
+
+  --dialog-bg:rgba(1, 40, 64, 0.9);
+}
+
+// 日期范围选择器（与 lyChart/FlightDetectionStatistics 统计卡一致，蓝色主题下全局生效）
+:root.blue,
+body.blue {
+  .buttonA {
+    background: var(--ep-botton-bg-color);
+    border: 1px solid var(--ep-botton-border-color);
+    box-shadow:var(--ep-botton-box-shadow);
+    padding: 0;
+    width: 96px;
+    height: 32px;
+  }
+  .buttonA:hover {
+    background: var(--ep-botton-hover-bg-color);
+    color:#fff
+  }
+  .button-warn {
+    background: rgba(105, 7, 7, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow:inset 0px 0px 4px  rgba(212, 40, 40, 1);
+  }
+  .button-warn:hover{
+    background: rgba(136, 11, 11, 0.7);
+  }
+
+  .ep-date-range-picker{
+    background: rgba(0, 39, 64, 0.7);
+  }
+  .ep-range-editor.is-disabled {
+    background-color: rgb(98 116 139 / 76%);
+  }
+  .ep-date-editor.ep-date-editor--daterange {
+    width: 100%;
+
+    --ep-date-editor-daterange-width: 100%;
+
+    .ep-range-input {
+      background: rgba(0, 39, 64, 0.0);
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .ep-range-separator {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .ep-range__icon,
+    .ep-range__close-icon {
+      color: rgba(255, 255, 255, 0.6);
+    }
+  }
+  .ep-select__wrapper,
+  .ep-input__wrapper{
+    box-shadow: 0 0 0 0px rgba(69, 227, 247, 0.5) inset;
+    border: 1px solid;
+    box-sizing: border-box;
+    border-image: linear-gradient(180deg, rgba(189, 235, 255, 0.8) 0%, rgba(69, 227, 247, 1) 100%) 1;
+    background: linear-gradient(180deg, rgba(0, 81, 186, 0.16) 0%, rgba(33, 188, 255, 0.08) 49.3%, rgba(45, 115, 227, 0.16) 100%), rgba(0, 0, 0, 0.6);
+  }
+  // class 写在 el-input / el-select 根节点上，与 __wrapper 是「父含子」，不能写成 __wrapper .form-row
+  .form_item.ep-input .ep-input__wrapper,
+  .form_item.ep-input-number .ep-input__wrapper,
+  .form_item.ep-select .ep-select__wrapper {
+    border: 1px solid rgba(74, 100, 125, 0.6);
+    border-image: none;
+  }
+  .ep-select-dropdown{
+    background-color: rgba(0, 39, 64, 0.7);;
+  }
+
+  // 全局滚动条（蓝色主题下各页面可滚动区域统一风格）
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.35) rgba(255, 255, 255, 0.1);
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 3px;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.5);
+    }
+  }
+}
+
+// 应用蓝色主题时，body 背景色也设置为深蓝色
+body.blue {
+  background-color: #0a1929;
+  color: #ffffff;
+}
+
